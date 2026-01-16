@@ -56,6 +56,7 @@ class User:
         friend.friends.add(self.name)
         activity_str = f"{self.name} added {friend.name} as friend"
         self.activity.append(activity_str)
+        friend.activity.append(activity_str)
 
 
 class MiniVenmo:
